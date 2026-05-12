@@ -1,0 +1,37 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Facial Symmetry & Proportion Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Facial Symmetry & Proportion Analyzer</h1>
+
+    <div class="container">
+        <video id="video" autoplay playsinline></video>
+        <canvas id="canvas"></canvas>
+    </div>
+
+    <div id="results">
+        <h2>Results</h2>
+        <p id="score">Symmetry Score: --</p>
+        <p id="details">Analyzing...</p>
+        <p id="golden">Golden Ratio: --</p>
+        <p id="report">Face Proportion Report: --</p>
+    </div>
+
+    <button id="savePDF">Save Report as PDF</button>
+
+    <!-- MediaPipe -->
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/face_mesh/face_mesh.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+
+    <!-- PDF Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
